@@ -23,6 +23,7 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
   <div class="pub">
     <div class="pub__title">Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model</div>
     <div class="pub__authors">Chris Dongjoo Kim<i class="fas fa-heart pub-heart" aria-hidden="true"></i>*, Sangho Lee<i class="fas fa-heart pub-heart" aria-hidden="true"></i>*, Christopher Clark<i class="fas fa-heart pub-heart" aria-hidden="true"></i>*, Heeseung Yun<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, <strong>Jaehyeon Son</strong><i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Suhwan Choi<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Yeonseok Jung<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Taira Anderson<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Sangkyu Lee, Weikai Huang, Savya Khosla, Yue Yang, Vincent Shao, Jaemin Cho, Rohun Tripathi, Zhongzheng Ren, Jae Sung Park, Winson Han, Zsolt Kira, Gunhee Kim, Ranjay Krishna<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Noah A. Smith<i class="fas fa-heart pub-heart" aria-hidden="true"></i></div>
+    <div class="pub__note"><i class="fas fa-heart pub-heart" aria-hidden="true"></i> marks core contributors.</div>
     <div class="pub__links">
       <a class="pub-btn" href="https://allenai.org/blog/molmo3">Blog</a>
       <a class="pub-btn" href="https://allenai.org/papers/molmo3">Paper</a>
@@ -99,7 +100,7 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
   </div>
 </div>
 
-<p class="pub-note">* denotes equal contribution. <i class="fas fa-heart pub-heart" aria-hidden="true"></i> marks core contributors.</p>
+<p class="pub-note">* denotes equal contribution.</p>
 
 ## Education
 

@@ -43,8 +43,15 @@
   vertical-align: 0.65em;
 }
 
-.pub-note .pub-heart {
-  margin: 0 0.1em 0 0;
+/* per-entry legend line, e.g. what the heart means */
+.pub__note {
+  margin-top: 0.2em;
+  color: $gray;
+  font-size: 0.75em;
+
+  .pub-heart {
+    margin: 0 0.1em 0 0;
+  }
 }
 
 .pub__venue {
