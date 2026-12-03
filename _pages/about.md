@@ -21,6 +21,16 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
 
 <div class="pub-list">
   <div class="pub">
+    <div class="pub__title">Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model</div>
+    <div class="pub__authors">Chris Dongjoo Kim<i class="fas fa-heart pub-heart" aria-hidden="true"></i>*, Sangho Lee<i class="fas fa-heart pub-heart" aria-hidden="true"></i>*, Christopher Clark<i class="fas fa-heart pub-heart" aria-hidden="true"></i>*, Heeseung Yun<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, <strong>Jaehyeon Son</strong><i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Suhwan Choi<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Yeonseok Jung<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Taira Anderson<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Sangkyu Lee, Weikai Huang, Savya Khosla, Yue Yang, Vincent Shao, Jaemin Cho, Rohun Tripathi, Zhongzheng Ren, Jae Sung Park, Winson Han, Zsolt Kira, Gunhee Kim, Ranjay Krishna<i class="fas fa-heart pub-heart" aria-hidden="true"></i>, Noah A. Smith<i class="fas fa-heart pub-heart" aria-hidden="true"></i></div>
+    <div class="pub__links">
+      <a class="pub-btn" href="https://allenai.org/blog/molmo3">Blog</a>
+      <a class="pub-btn" href="https://allenai.org/papers/molmo3">Paper</a>
+      <a class="pub-btn" href="https://github.com/allenai/molmo3">Code</a>
+      <a class="pub-btn" href="https://huggingface.co/collections/allenai/molmo3">Models &amp; Datasets</a>
+    </div>
+  </div>
+  <div class="pub">
     <div class="pub__title">SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos</div>
     <div class="pub__authors"><strong>Jaehyeon Son</strong>, Junhyun Kim, Kyle Kam, Jeremiah Coholich, Seok Joon Kim, Jinhoo Kim, Chris Dongjoo Kim, Jaemin Cho, Dieter Fox, Zsolt Kira</div>
     <div class="pub__venue">CoRL 2026</div>
@@ -89,7 +99,7 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
   </div>
 </div>
 
-<p class="pub-note">* denotes equal contribution.</p>
+<p class="pub-note">* denotes equal contribution. <i class="fas fa-heart pub-heart" aria-hidden="true"></i> marks core contributors.</p>
 
 ## Education
 

@@ -35,6 +35,18 @@
   line-height: 1.5;
 }
 
+/* core-contributor marker, matching the pink heart in the Molmo3 tech report */
+.pub-heart {
+  margin-left: 0.15em;
+  color: #f0529c;
+  font-size: 0.55em;
+  vertical-align: 0.65em;
+}
+
+.pub-note .pub-heart {
+  margin: 0 0.1em 0 0;
+}
+
 .pub__venue {
   margin-top: 0.1em;
   font-style: italic;
