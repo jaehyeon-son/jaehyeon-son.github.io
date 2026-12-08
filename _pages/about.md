@@ -43,17 +43,6 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
     </div>
   </div>
   <div class="pub">
-    <div class="pub__title">SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos</div>
-    <div class="pub__authors"><strong>Jaehyeon Son</strong>, Junhyun Kim, Kyle Kam, Jeremiah Coholich, Seok Joon Kim, Jinhoo Kim, Chris Dongjoo Kim, Jaemin Cho, Dieter Fox, Zsolt Kira</div>
-    <div class="pub__venue">CoRL 2026</div>
-    <div class="pub__links">
-      <a class="pub-btn" href="https://jaehyeon-son.github.io/seetraceact/">Project</a>
-      <a class="pub-btn" href="https://arxiv.org/abs/2606.02745">Paper</a>
-      <a class="pub-btn" href="https://github.com/jaehyeon-son/SeeTraceAct">Code</a>
-      <a class="pub-btn" href="https://huggingface.co/datasets/Sondroid/RoboCasa-DC">Dataset</a>
-    </div>
-  </div>
-  <div class="pub">
     <div class="pub__title">Lies We Can See: Joint Verbal and Non-Verbal Deception by VLM Agents in Embodied Social Interactions</div>
     <div class="pub__authors">Jaewoo Ahn*, Junseo Kim*, Hyunseo Kim, Heeseung Yun, <strong>Jaehyeon Son</strong>, Zsolt Kira, Gunhee Kim</div>
     <div class="pub__venue">Preprint</div>
@@ -62,6 +51,17 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
       <a class="pub-btn" href="https://arxiv.org/abs/2608.30428">Paper</a>
       <a class="pub-btn" href="https://github.com/JunseoKim0103/Lies-We-Can-See">Code</a>
       <a class="pub-btn" href="https://huggingface.co/datasets/JasonKim00/lies-we-can-see">Dataset</a>
+    </div>
+  </div>
+  <div class="pub">
+    <div class="pub__title">SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos</div>
+    <div class="pub__authors"><strong>Jaehyeon Son</strong>, Junhyun Kim, Kyle Kam, Jeremiah Coholich, Seok Joon Kim, Jinhoo Kim, Chris Dongjoo Kim, Jaemin Cho, Dieter Fox, Zsolt Kira</div>
+    <div class="pub__venue">CoRL 2026</div>
+    <div class="pub__links">
+      <a class="pub-btn" href="https://jaehyeon-son.github.io/seetraceact/">Project</a>
+      <a class="pub-btn" href="https://arxiv.org/abs/2606.02745">Paper</a>
+      <a class="pub-btn" href="https://github.com/jaehyeon-son/SeeTraceAct">Code</a>
+      <a class="pub-btn" href="https://huggingface.co/datasets/Sondroid/RoboCasa-DC">Dataset</a>
     </div>
   </div>
   <div class="pub">
