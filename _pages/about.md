@@ -33,6 +33,16 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
     </div>
   </div>
   <div class="pub">
+    <div class="pub__title">DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?</div>
+    <div class="pub__authors">Minyoung Lee, Zhanpeng Luo, <strong>Jaehyeon Son</strong>, Crimson Stambaugh, Chuning Zhu, Haoquan Fang, Ranjay Krishna, Zsolt Kira, Junsuk Choe, Jaemin Cho</div>
+    <div class="pub__venue">Preprint</div>
+    <div class="pub__links">
+      <a class="pub-btn" href="https://demoshift.github.io/">Project</a>
+      <a class="pub-btn" href="https://arxiv.org/abs/2612.08887">Paper</a>
+      <a class="pub-btn" href="https://github.com/MYMY-young/DemoShift-Bench">Code</a>
+    </div>
+  </div>
+  <div class="pub">
     <div class="pub__title">SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos</div>
     <div class="pub__authors"><strong>Jaehyeon Son</strong>, Junhyun Kim, Kyle Kam, Jeremiah Coholich, Seok Joon Kim, Jinhoo Kim, Chris Dongjoo Kim, Jaemin Cho, Dieter Fox, Zsolt Kira</div>
     <div class="pub__venue">CoRL 2026</div>
