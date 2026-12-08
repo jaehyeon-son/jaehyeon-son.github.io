@@ -29,6 +29,7 @@ In particular, I ask what spatial understanding a robot policy needs, and how th
       <a class="pub-btn" href="https://allenai.org/papers/molmo3">Paper</a>
       <a class="pub-btn" href="https://github.com/allenai/molmo3">Code</a>
       <a class="pub-btn" href="https://huggingface.co/collections/allenai/molmo3">Models &amp; Datasets</a>
+      <a class="pub-btn" href="https://playground.allenai.org/?model=molmo3-8b">Demo</a>
     </div>
   </div>
   <div class="pub">
